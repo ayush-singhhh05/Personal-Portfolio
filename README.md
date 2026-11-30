@@ -1,18 +1,6 @@
 <h1 align="center">Ayush Kumar | Personal Portfolio</h1>
+<p align="center"><strong>Computer Science (AI &amp; ML) Student</strong><br>Bosscoder School of Technology</p>
 
-## [🌐 Open Portfolio — Live Website](https://ayush-singhhh05.github.io/Web-Development-Lab/)
-
-**[Click here to open the portfolio on any device](https://ayush-singhhh05.github.io/Web-Development-Lab/)**
-
-Public link: https://ayush-singhhh05.github.io/Web-Development-Lab/
-
-<p align="center"><strong>Computer Science (AI &amp; ML) Student · Web Development · Programming</strong></p>
-<p align="center">Bosscoder School of Technology</p>
-<p align="center">
-  <a href="https://github.com/ayush-singhhh05">GitHub Profile</a> &nbsp;·&nbsp;
-  <a href="https://ayush-singhhh05.github.io/Web-Development-Lab/">Live Portfolio (Any Device)</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ayush-singhhh05/Web-Development-Lab">Web Development Lab</a>
-</p>
 <p align="center">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white">
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white">
@@ -20,15 +8,21 @@ Public link: https://ayush-singhhh05.github.io/Web-Development-Lab/
   <img alt="Git" src="https://img.shields.io/badge/Git-24292F?style=flat-square&amp;logo=git&amp;logoColor=white">
 </p>
 
+<p align="center">
+  <a href="https://ayush-singhhh05.github.io/Web-Development-Lab/"><img alt="Open Portfolio" src="https://img.shields.io/badge/OPEN_PORTFOLIO-238636?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ayush-singhhh05">GitHub Profile</a> &nbsp;·&nbsp;
+  <a href="#featured-projects">Featured Projects</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ayush-singhhh05/Web-Development-Lab">Web Development Lab</a>
+</p>
+
 <p align="center"><img src="assets/code-to-creation-v2.svg" alt="From code to creation — animated editor and browser preview" width="760"></p>
 
+<p align="center"><sub>3 featured projects · 13 lab practicals · Responsive portfolio</sub></p>
+
 ---
-
-## View online
-
-**[Open the public portfolio →](https://ayush-singhhh05.github.io/Web-Development-Lab/)**
-
-The public portfolio is hosted through the Web Development Lab repository. Use this link on any device with internet access; no local server is needed.
 
 ## About this portfolio
 
