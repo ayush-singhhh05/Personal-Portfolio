@@ -1,7 +1,13 @@
 # Ayush Kumar — Personal Portfolio
 
-Personal portfolio built with HTML, CSS and JavaScript. Includes education, skills, projects, kabaddi participation and certifications.
+Personal portfolio built with HTML, CSS and JavaScript, featuring the Silver Smoke theme, education, skills, projects, kabaddi participation and certifications.
 
-The original coursework repository remains at [Web-Development-Lab](https://github.com/ayush-singhhh05/Web-Development-Lab).
+## Run locally
+Open `index.html` in a browser. Keep `assets`, `style.css` and `script.js` together.
 
-Open `index.html` in a browser to view the portfolio after all files have been copied.
+The AstroVerse project screenshot is served by the original [Web-Development-Lab](https://github.com/ayush-singhhh05/Web-Development-Lab) website. The interactive demo is included locally.
+
+## Coursework
+[Web-Development-Lab](https://github.com/ayush-singhhh05/Web-Development-Lab) remains the original college submission repository.
+
+The contact form validates input only; use the email link to send a message.
