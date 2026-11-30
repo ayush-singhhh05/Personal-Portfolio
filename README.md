@@ -1,4 +1,11 @@
 <h1 align="center">Ayush Kumar | Personal Portfolio</h1>
+
+## [🌐 Open Portfolio — Live Website](https://ayush-singhhh05.github.io/Web-Development-Lab/)
+
+**[Click here to open the portfolio on any device](https://ayush-singhhh05.github.io/Web-Development-Lab/)**
+
+Public link: https://ayush-singhhh05.github.io/Web-Development-Lab/
+
 <p align="center"><strong>Computer Science (AI &amp; ML) Student · Web Development · Programming</strong></p>
 <p align="center">Bosscoder School of Technology</p>
 <p align="center">
