@@ -20,6 +20,8 @@ Public link: https://ayush-singhhh05.github.io/Web-Development-Lab/
   <img alt="Git" src="https://img.shields.io/badge/Git-24292F?style=flat-square&amp;logo=git&amp;logoColor=white">
 </p>
 
+<p align="center"><img src="assets/code-to-creation-v2.svg" alt="From code to creation — animated editor and browser preview" width="760"></p>
+
 ---
 
 ## View online
