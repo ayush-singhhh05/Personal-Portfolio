@@ -1,9 +1,8 @@
-# Language statistics for the primary portfolio and lab source.
-# AstroVerse is a separately developed, bundled team-project demo.
-# Keep the demo fully accessible, but omit it from these language statistics.
-assets/astroverse.html linguist-detectable=false
+# Count the primary portfolio source in GitHub Linguist statistics.
+index.html linguist-language=HTML linguist-detectable -linguist-generated -linguist-vendored
+style.css linguist-language=CSS linguist-detectable -linguist-generated -linguist-vendored
+script.js linguist-language=JavaScript linguist-detectable -linguist-generated -linguist-vendored
 
-# Count the actual HTML, CSS and JavaScript source files.
-*.html linguist-language=HTML
-*.css linguist-language=CSS linguist-detectable=true linguist-generated=false
-*.js linguist-language=JavaScript linguist-detectable=true linguist-generated=false
+# Separately developed team-project demo, bundled as a standalone HTML asset.
+# Exclude its bundle from primary portfolio statistics without deleting it.
+assets/astroverse.html linguist-vendored -linguist-detectable
