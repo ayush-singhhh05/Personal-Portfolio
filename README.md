@@ -3,7 +3,7 @@
 <p align="center">Bosscoder School of Technology</p>
 <p align="center">
   <a href="https://github.com/ayush-singhhh05">GitHub Profile</a> &nbsp;·&nbsp;
-  <a href="https://ayush-singhhh05.github.io/Personal-Portfolio/">Portfolio Website</a> &nbsp;·&nbsp;
+  <a href="https://ayush-singhhh05.github.io/Web-Development-Lab/">Live Portfolio (Any Device)</a> &nbsp;·&nbsp;
   <a href="https://github.com/ayush-singhhh05/Web-Development-Lab">Web Development Lab</a>
 </p>
 <p align="center">
@@ -14,6 +14,12 @@
 </p>
 
 ---
+
+## View online
+
+**[Open the public portfolio →](https://ayush-singhhh05.github.io/Web-Development-Lab/)**
+
+The public portfolio is hosted through the Web Development Lab repository. Use this link on any device with internet access; no local server is needed.
 
 ## About this portfolio
 
@@ -59,7 +65,7 @@ A proposed student presence and attendance system, currently at the project-plan
 - Certifications: Indian Forensic Science, Bodybuilding Blueprint and Camp K12.
 - Interests: programming, web design and exploring technology.
 
-## Run locally
+## Optional: run locally for development
 
 ```bash
 git clone https://github.com/ayush-singhhh05/Personal-Portfolio.git
@@ -67,7 +73,7 @@ cd Personal-Portfolio
 python3 -m http.server 8000
 ```
 
-Open [http://localhost:8000](http://localhost:8000) in your browser. No package installation or build step is needed.
+Once the server is running on your own computer, enter `http://127.0.0.1:8000/` in that computer's browser. Do not share this local address. No package installation or build step is needed.
 
 ```text
 Personal-Portfolio/
