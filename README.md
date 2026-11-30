@@ -84,7 +84,6 @@ Personal-Portfolio/
 ├── index.html
 ├── style.css
 ├── script.js
-├── .nojekyll
 └── README.md
 ```
 
